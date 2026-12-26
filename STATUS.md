@@ -1,5 +1,13 @@
 # status
 
+## 2026-12-26 glimmer 1.5 version facts, conceptual segment for Dec 26 meetup
+
+- model: Muse Glimmer 1.5, 30B dense causal transformer with perception encoder (29.6B total per the model card), Apache 2.0, released December 2026. card: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+- new in 1.5 over the 1.0 this repo runs locally: native video input (plus image), 1M+ token context with extended-context training, quantization-aware distillation plus speculative decoding for faster local inference, same 30B size.
+- segment shape for the meetup: conceptual, said out loud. no local 1.5 run exists here; the v1 local lane (17 GB Q4_K_M gguf, llama.cpp, text-only, measured CPU-only 0.28 tok/s decode) stays the only measured Glimmer row in this repo.
+- unmeasured and null until a run says otherwise: 1.5 local throughput, 1M-context behavior on an agent loop, cost per finished task.
+
+
 ## 2026-12-10 scaffold
 
 - created from [ergo](https://github.com/BryanChasko/ergo) shape: README decision-first, `glimmer_lab` harness, `evals/tasks.json` fixture tracks, `tests/`, `bin/check`, `docs/references/`, `runs/` ledger.
